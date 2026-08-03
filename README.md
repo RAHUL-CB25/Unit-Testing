@@ -105,23 +105,6 @@ Generate a coverage report:
 coverage run -m unittest discover -s tests
 ```
 
-Display the coverage summary:
-
-```bash
-coverage report
-```
-
-Generate an HTML coverage report:
-
-```bash
-coverage html
-```
-
-Open the generated report:
-
-```text
-htmlcov/index.html
-```
 
 ---
 
