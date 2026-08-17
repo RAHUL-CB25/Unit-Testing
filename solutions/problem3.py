@@ -7,22 +7,22 @@ def extra_runs_conceded(year):
 
     with open("./data/mock_matches.csv", "r") as file:
 
-        reader = csv.DictReader(file)
+        match_records = csv.Dictdelivery_records(file)
 
-        for row in reader:
+        for match_record  in match_records:
 
-            if row["season"] == str(year):
-                match_ids.add(row["id"])
+            if match_record ["season"] == str(year):
+                match_ids.add(match_record ["id"])
 
     extra_runs = {}
 
     with open("./data/mock_deliveries.csv", "r") as file:
-        reader = csv.DictReader(file)
-        for row in reader:
-            if row["match_id"] in match_ids:
+        delivery_records = csv.Dictdelivery_records(file)
+        for delivery_record in delivery_records:
+            if delivery_record["match_id"] in match_ids:
 
-                bowling_team = row["bowling_team"]
-                runs = int(row["extra_runs"])
+                bowling_team = delivery_record["bowling_team"]
+                runs = int(delivery_record["extra_runs"])
 
                 if bowling_team in extra_runs:
                     extra_runs[bowling_team] += runs

@@ -4,12 +4,12 @@ import csv
 def matches_won_per_year():
     matches_won = {}
     with open("./data/mock_matches.csv", "r") as file:
-        reader = csv.DictReader(file)
+        match_records = csv.DictReader(file)
 
-        for row in reader:
+        for match_record in match_records:
 
-            season = row["season"]
-            winner = row["winner"]
+            season = match_record["season"]
+            winner = match_record["winner"]
 
             if winner == "":
                 continue

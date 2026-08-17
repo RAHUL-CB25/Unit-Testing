@@ -4,7 +4,6 @@ from solutions.problem4 import execute
 
 
 class TestProblem4(unittest.TestCase):
-
     def test_top_economical_bowlers(self):
 
         expected = {

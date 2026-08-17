@@ -4,10 +4,9 @@ import csv
 def calculate_matches_per_year():
     matches_per_year = {}
     with open("./data/mock_matches.csv", "r") as file:
-        reader = csv.DictReader(file)
-        for row in reader:
-
-            season = row["season"]
+        match_records = csv.DictReader(file)
+        for match_record in match_records:
+            season = match_record["season"]
 
             if season in matches_per_year:
                 matches_per_year[season] += 1
