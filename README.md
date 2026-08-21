@@ -86,7 +86,7 @@ Replace `problem1.py` with the required problem file.
 Run a specific test file:
 
 ```bash
-python -m unittest tests.test_problem1
+python -m unittest -v tests.test_problem1
 ```
 
 Run all test cases:

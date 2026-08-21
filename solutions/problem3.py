@@ -9,10 +9,10 @@ def extra_runs_conceded(year):
 
         match_records = csv.Dictdelivery_records(file)
 
-        for match_record  in match_records:
+        for match_record in match_records:
 
-            if match_record ["season"] == str(year):
-                match_ids.add(match_record ["id"])
+            if match_record["season"] == str(year):
+                match_ids.add(match_record["id"])
 
     extra_runs = {}
 
